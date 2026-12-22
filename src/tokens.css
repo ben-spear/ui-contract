@@ -1,0 +1,7 @@
+:root{
+  --bs-bg:#23292F; --bs-bg-deep:#171B1F; --bs-text:#DEE2E3; --bs-text-muted:#878B8E; --bs-accent:#34A0D5;
+  --bs-font-display:"Polymath Display","Arial Black",sans-serif; --bs-font-body:"Söhne","Helvetica Neue",Arial,sans-serif;
+  --bs-h1:96px; --bs-h2:32.16px; --bs-h3:24.08px; --bs-body:18.69px; --bs-small:14px; --bs-caption:12px;
+  --bs-tracking-display:0.02em; --bs-gap:11px; --bs-section-top:130px; --bs-radius:1px;
+  --bs-btn-pad:16px 32px;
+}
